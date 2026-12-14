@@ -1,11 +1,14 @@
-# Deep Learning Coursework
+Deep Learning Homework
 
-A structured collection of course materials, assignments, experiments, and solutions for the Deep Learning course. The repository separates the materials provided by the professor from my own assignment work and solutions so that each item can be reviewed independently.
+This repository contains homework assignments, practical implementations, experiments, and learning materials for the Deep Learning course.
 
-## Repository structure
+The repository is organized into two main sections:
 
-```text
-Deep-Learning-Coursework/
+Professor-Materials: Original files and notebooks provided by the professor.
+Assignments: My own solutions, implementations, explanations, and experimental results.
+Repository Structure
+text
+Deep-Learning-Homework/
 │
 ├── README.md
 │
@@ -14,54 +17,207 @@ Deep-Learning-Coursework/
 │   │   ├── 1-MNIST_Visualize.ipynb
 │   │   ├── 2-MNIST_MLP.ipynb
 │   │   └── 3-MNIST_Questions.ipynb
+│   │
 │   └── sequence_to_sequence_addition.ipynb
 │
 ├── Assignments/
-│   ├── Exercise-01/   # Determining the number of parameters in an MLP
-│   ├── Exercise-02/   # Review of loss functions and optimizers
+│   ├── Exercise-01/
+│   │   ├── README.md
+│   │   └── solution.ipynb
+│   │
+│   ├── Exercise-02/
+│   │   ├── README.md
+│   │   └── solution.ipynb
+│   │
 │   ├── Exercise-03/
-│   ├── Exercise-04/   # Gradient Descent vs. Stochastic Gradient Descent
+│   │   ├── README.md
+│   │   └── solution.ipynb
+│   │
+│   ├── Exercise-04/
+│   │   ├── README.md
+│   │   └── solution.ipynb
+│   │
 │   ├── Exercise-05/
+│   │   ├── README.md
+│   │   └── solution.ipynb
+│   │
 │   └── Exercise-06/
+│       ├── README.md
+│       └── solution.ipynb
 │
-└── Solutions/
-    ├── MNIST/
-    └── Sequence-to-Sequence/
-```
+└── requirements.txt
 
-## Assignments
+Homework Assignments
+Exercise 01 — Multi-Layer Perceptron (MLP)
 
-| Exercise | Topic | Current contents |
-|---|---|---|
-| [Exercise 01](Assignments/Exercise-01/) | **Determining MLP parameters** — methods for choosing the number of hidden layers, neurons, and trainable parameters in a Multi-Layer Perceptron. | Folder prepared; assignment write-up/notebook to be added. |
-| [Exercise 02](Assignments/Exercise-02/) | **Loss functions and optimizers** — review and comparison of 10 loss functions and 10 optimization algorithms, including their principles, strengths, limitations, and applications. | Review document and original SVG diagrams included. |
-| [Exercise 03](Assignments/Exercise-03/) | To be specified. | Folder reserved. |
-| [Exercise 04](Assignments/Exercise-04/) | **Gradient Descent vs. Stochastic Gradient Descent** — mathematical explanation, numerical example, mini-batch comparison, and discussion of 10 additional weight-update methods. | Review document and original SVG diagrams included. |
-| [Exercise 05](Assignments/Exercise-05/) | To be specified. | Folder reserved. |
-| [Exercise 06](Assignments/Exercise-06/) | To be specified. | Folder reserved. |
+Topic: Calculating the number of parameters in Multi-Layer Perceptron networks.
 
-## Professor-provided materials
+Description:
 
-The `Professor-Materials/` directory is reserved for the original course notebooks and files. These should be kept separate from my own solutions and assignment reports.
+Study the architecture of MLP neural networks and learn how to calculate the total number of trainable parameters.
 
-- `MNIST/`: visualization, MLP implementation, and question notebooks.
-- `sequence_to_sequence_addition.ipynb`: sequence-to-sequence addition exercise.
+Tasks:
 
-## Solutions
+Understand the structure of an MLP network.
+Calculate the number of weights and biases.
+Determine the total number of trainable parameters for different network architectures.
+Analyze how the number of layers and neurons affects the parameter count.
 
-The `Solutions/` directory is intended for completed solutions to the professor-provided practical materials. Solutions should be clearly named and, where useful, accompanied by brief explanations and reproducible code.
+Solution: Assignments/Exercise-01/
 
-## How to use this repository
+Exercise 02 — Loss Functions and Optimizers
 
-1. Start with the relevant exercise folder under `Assignments/`.
-2. Open its `README.md` for the explanation, equations, figures, and references.
-3. Open notebooks in Jupyter Notebook, JupyterLab, or Google Colab when notebook files are added.
-4. Use the `Solutions/` directory for worked solutions to the practical course materials.
+Topic: Understanding loss functions and optimization algorithms.
 
-## Notes on academic sources and figures
+Tasks:
 
-Each written assignment includes references to the research papers or authoritative educational sources used. Diagrams in the assignment folders are original explanatory illustrations prepared for this coursework; they are not reproductions of copyrighted paper figures. Links to the source publications are provided where relevant.
+Introduce five different optimization algorithms (Optimizers).
+Introduce five different loss functions.
+Explain the mathematical formulas and working principles of each method.
+Describe their applications, advantages, and limitations.
 
-## Repository status
+Solution: Assignments/Exercise-02/
 
-This repository is being organized progressively. Only folders with actual documents or notebooks should be considered completed; reserved folders indicate planned coursework sections and do not imply that their contents are already available.
+Exercise 03 — MNIST Handwritten Digit Classification
+
+Topic: Image classification using the MNIST dataset.
+
+Tasks:
+
+Work with the MNIST handwritten digit dataset.
+Build a neural network for digit classification.
+Train the model to recognize handwritten digits (0–9).
+Evaluate the model's performance and classification accuracy.
+Analyze the experimental results.
+
+Professor's Materials:
+
+Professor-Materials/MNIST/1-MNIST_Visualize.ipynb
+Professor-Materials/MNIST/2-MNIST_MLP.ipynb
+Professor-Materials/MNIST/3-MNIST_Questions.ipynb
+
+Solution: Assignments/Exercise-03/
+
+Exercise 04 — Gradient Descent (GD) vs. Stochastic Gradient Descent (SGD)
+
+Topic: Comparing two fundamental optimization algorithms.
+
+Tasks:
+
+Explain Gradient Descent (GD).
+Explain Stochastic Gradient Descent (SGD).
+Describe their mathematical formulations and update rules.
+Compare their advantages and disadvantages.
+Discuss their computational efficiency and convergence behavior.
+
+Solution: Assignments/Exercise-04/
+
+Exercise 05 — Sequence-to-Sequence Learning
+
+Topic: Implementing a sequence-to-sequence model for addition.
+
+Tasks:
+
+Understand the sequence-to-sequence learning approach.
+Implement a neural network that learns to perform addition.
+Train the model using sequential input and output data.
+Evaluate the model's ability to perform addition.
+Analyze the model's learning performance.
+
+Professor's Material:
+
+Professor-Materials/sequence_to_sequence_addition.ipynb
+
+Solution: Assignments/Exercise-05/
+
+Exercise 06 — CNN, RNN, and GRU
+
+Topic: Practical implementation of different deep learning architectures.
+
+Tasks:
+
+Implement practical examples using Convolutional Neural Networks (CNN).
+Implement practical examples using Recurrent Neural Networks (RNN).
+Implement practical examples using Gated Recurrent Units (GRU).
+Explore the architectures and functionality of these models.
+Evaluate and compare their implementations.
+
+Solution: Assignments/Exercise-06/
+
+Professor-Provided Materials
+
+The Professor-Materials/ directory contains the original notebooks and resources provided by the professor.
+
+These files are kept separate from my personal implementations to preserve the original course materials.
+
+File	Description
+1-MNIST_Visualize.ipynb	MNIST dataset visualization
+2-MNIST_MLP.ipynb	MLP implementation using MNIST
+3-MNIST_Questions.ipynb	MNIST exercises and questions
+sequence_to_sequence_addition.ipynb	Sequence-to-sequence addition task
+My Solutions
+
+All personal implementations and answers are stored in the Assignments/ directory.
+
+Each exercise contains:
+
+README.md: Problem description, theoretical explanations, mathematical formulas, and solution details.
+solution.ipynb: Python code, experiments, visualizations, and results.
+
+Additional folders such as figures/ and results/ may be added when needed.
+
+Technologies and Libraries
+
+The following tools and libraries may be used throughout these assignments:
+
+Python
+NumPy
+Pandas
+Matplotlib
+Seaborn
+Scikit-learn
+TensorFlow / Keras
+PyTorch
+Jupyter Notebook
+Installation and Usage
+
+Clone the repository:
+
+bash
+git clone https://github.com/zahra-yazdani1372/Deep-Learning-Homework.git
+
+
+Navigate to the project directory:
+
+bash
+cd Deep-Learning-Homework
+
+
+Install the required dependencies:
+
+bash
+pip install -r requirements.txt
+
+
+Open the notebooks using Jupyter Notebook, JupyterLab, or Google Colab.
+
+Assignment Progress
+Exercise	Topic	Status
+01	MLP Parameter Calculation	Pending
+02	Loss Functions and Optimizers	Pending
+03	MNIST Classification	Pending
+04	GD vs. SGD	Pending
+05	Sequence-to-Sequence Addition	Pending
+06	CNN, RNN, and GRU	Pending
+
+The progress status will be updated as each assignment is completed.
+
+Author
+
+Zahra Yazdani
+
+Course: Deep Learning
+
+GitHub Repository: Deep-Learning-Homework
+
+This repository is maintained for educational purposes as part of the Deep Learning course.
