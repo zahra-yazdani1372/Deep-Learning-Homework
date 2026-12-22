@@ -1,0 +1,7 @@
+﻿Architecture,Operation,Correct,Total,Exact_Match_Accuracy
+CNN,addition,17,20,85.0
+CNN,subtraction,14,20,70.0
+RNN,addition,13,20,65.0
+RNN,subtraction,18,20,90.0
+GRU,addition,15,20,75.0
+GRU,subtraction,19,20,95.0
