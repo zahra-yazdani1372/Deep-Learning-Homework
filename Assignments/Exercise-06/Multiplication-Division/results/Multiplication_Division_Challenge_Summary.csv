@@ -1,0 +1,7 @@
+﻿Architecture,Operation,Correct_Predictions,Total_Test_Cases,Exact_Match_Accuracy
+CNN,multiplication,0,20,0.0
+CNN,division,8,20,0.4
+RNN,multiplication,0,20,0.0
+RNN,division,8,20,0.4
+GRU,multiplication,0,20,0.0
+GRU,division,9,20,0.45
